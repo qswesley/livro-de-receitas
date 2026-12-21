@@ -1,0 +1,19 @@
+{
+  "name": "qswesley/livro-de-receitas-api",
+  "description": "API PHP da plataforma Livro de Receitas",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
