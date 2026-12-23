@@ -3,8 +3,8 @@ export default function RecipeDetails() {
     <main className="recipe-details">
       <h2>Detalhes da Receita</h2>
       <article className="recipe-card">
-        <h2>{recipe.name}</h2>
-        <p>Tempo de preparo: {recipe.time}</p>
+        <h2>{name}</h2>
+        <p>Tempo de preparo: {time}</p>
       </article>
     </main>
   );

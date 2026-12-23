@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function Header() {
   return (
     <header class="bg-white">
@@ -11,19 +13,19 @@ export default function Header() {
         <nav aria-label="Global">
           <ul class="flex items-center gap-6 text-sm">
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> Início </a>
+              <Link class="text-gray-500 transition hover:text-gray-500/75" to="/"> Início </Link>
             </li>
 
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> Receitas </a>
+              <Link class="text-gray-500 transition hover:text-gray-500/75" to="/receitas"> Receitas </Link>
             </li>
 
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> Categorias </a>
+              <Link class="text-gray-500 transition hover:text-gray-500/75" to="/categorias"> Categorias </Link>
             </li>
 
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> Sobre </a>
+              <Link class="text-gray-500 transition hover:text-gray-500/75" to="/sobre"> Sobre </Link>
             </li>
           </ul>
         </nav>
