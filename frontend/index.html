@@ -6,10 +6,18 @@
     <meta name="theme-color" content="#f59e0b" />
     <meta name="description" content="Descubra, organize e compartilhe receitas." />
     <title>Livro de Receitas</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
-    <script type="module" src="/backend/recipes.js"></script>
+    <script>
+      const mobileMenu = document.getElementById('mobile-menu')
+      const mobileMenuToggle = document.querySelector('[popovertarget="mobile-menu"]')
+
+      mobileMenu.addEventListener('toggle', (toggleEvent) => {
+        mobileMenuToggle.setAttribute('aria-expanded', String(toggleEvent.newState === 'open'))
+      })
+    </script>
   </body>
 </html>
